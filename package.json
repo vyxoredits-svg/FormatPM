@@ -1,0 +1,31 @@
+{
+  "name": "formatpm",
+  "version": "1.0.0",
+  "description": "Deterministic, Zero-Configuration AST-Preserving Visual Formatting Engine & Style Authority for the ± Ecosystem",
+  "type": "module",
+  "main": "fmt.js",
+  "bin": {
+    "fmt": "./fmt.js"
+  },
+  "scripts": {
+    "test": "node tests/harness.js && node tests/dogfood.js",
+    "test:harness": "node tests/harness.js",
+    "test:dogfood": "node tests/dogfood.js"
+  },
+  "keywords": [
+    "formatter",
+    "ast-safe",
+    "originpm",
+    "vectorpm",
+    "corepm",
+    "pkgpm",
+    "formatting-authority",
+    "zero-config",
+    "deterministic"
+  ],
+  "author": "Ecosystem Platform Architects",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
